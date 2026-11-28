@@ -1,0 +1,12 @@
+{% assign paper = include.paper %}
+<li class="publication-entry">
+  {% if paper.venue %}
+    {% assign venue = paper.venue_short | default: paper.venue %}
+    <span class="publication-venue publication-venue--{{ venue | slugify }}">{{ venue | escape }} {{ paper.date | date: '%Y' }}</span>
+  {% endif %}
+  <div>
+    <h4>{% if paper.paperurl %}<a href="{{ paper.paperurl | escape }}">{{ paper.title | escape }}</a>{% else %}{{ paper.title | escape }}{% endif %}</h4>
+    {% include publication-authors.html authors=paper.authors %}
+    {% include publication-links.html paper=paper %}
+  </div>
+</li>

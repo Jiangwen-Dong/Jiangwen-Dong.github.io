@@ -20,7 +20,7 @@ fi
 
 # Check if the markdown CV exists
 if [ ! -f "$CV_MARKDOWN" ]; then
-  echo "Error: Markdown CV not found at $CV_MARKDOWN"
+  echo "This site maintains its CV directly in $CV_JSON."
   exit 1
 fi
 

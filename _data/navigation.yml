@@ -1,9 +1,11 @@
 main:
+  - title: "About"
+    fragment: about
+  - title: "News"
+    fragment: news
   - title: "Publications"
-    url: /publications/
-
-  - title: "Research"
-    url: /research/
-
-  - title: "CV"
-    url: /cv-json/
+    fragment: publications
+  - title: "Awards"
+    fragment: honors-and-awards
+  - title: "Education"
+    fragment: education

@@ -1,107 +1,57 @@
 {
   "basics": {
     "name": "Jiangwen Dong",
+    "label": "PhD student at The Hong Kong Polytechnic University",
     "email": "jiangwen.dong@connect.polyu.hk",
-    "phone": "",
     "website": "https://jiangwen-dong.github.io",
-    "summary": "Currently a PhD student in PolyU.",
     "location": {
-      "address": "",
-      "postalCode": "",
-      "city": "Hong Kong",
-      "countryCode": "CN",
-      "region": "Hong Kong SAR"
+      "city": "Hong Kong"
     },
     "profiles": [
       {
         "network": "Google Scholar",
-        "username": "",
         "url": "https://scholar.google.com/citations?user=Kl-dTYAAAAAJ"
       },
       {
         "network": "GitHub",
-        "username": "Jiangwen-Dong",
         "url": "https://github.com/Jiangwen-Dong"
       }
     ]
   },
-  "work": [],
   "education": [
     {
-      "institution": "The Hong Kong Polytechnic University",
-      "area": "Ph.D in Data Science and Artificial Intelligence",
-      "studyType": "",
-      "startDate": "2024",
-      "endDate": "Now",
-      "gpa": null,
-      "courses": []
+      "institution": "The Hong Kong Polytechnic University (PolyU)",
+      "area": "PhD in Data Science and Artificial Intelligence",
+      "studyType": "Ph.D. student",
+      "startDate": "2024-09"
     },
     {
-      "institution": "Zhejiang University",
+      "institution": "Zhejiang University (ZJU)",
       "area": "B.S. in Engineering",
-      "studyType": "",
-      "startDate": "2020",
-      "endDate": "2024",
-      "gpa": 3.91/4,
-      "courses": []
+      "studyType": "B.S.",
+      "startDate": "2020-09",
+      "endDate": "2024-07",
+      "gpa": "3.91/4"
     }
   ],
   "skills": [
-  {
-    "name": "Programming",
-    "keywords": ["Python", "PyTorch", "TensorFlow", "C++"]
-  },
-  {
-    "name": "Research Areas",
-    "keywords": ["Multi-Agent Systems", "Graph Neural Networks", "LLM Reasoning", "Distributed Systems"]
-  }
-],
-  "languages": [],
+    {
+      "name": "Programming",
+      "keywords": ["Python", "PyTorch", "TensorFlow", "C++"]
+    },
+    {
+      "name": "Research Areas",
+      "keywords": ["Multi-Agent Systems", "Graph Neural Networks", "LLM Reasoning", "Distributed Systems"]
+    }
+  ],
   "interests": [
-  {
-    "name": "Graph-Driven Multi-Agent Systems",
-    "keywords": ["agent collaboration", "graph reasoning", "heterogeneous reasoning"]
-  },
-  {
-    "name": "Efficient LLM Inference",
-    "keywords": ["edge computing", "task scheduling", "token efficiency"]
-  }
-],
-  "references": [],
-  "publications": [
     {
-      "name": "S-DAG: A Subject-Based Directed Acyclic Graph for Multi-Agent Heterogeneous Reasoning",
-      "publisher": "AAAI2026",
-      "releaseDate": "2026-01-20",
-      "website": "https://arxiv.org/abs/2511.06727",
-      "summary": "This paper is about the multi-agent collaboration."
+      "name": "Graph-Driven Multi-Agent Systems",
+      "keywords": ["agent collaboration", "graph reasoning", "heterogeneous reasoning"]
     },
-  ],
-  "presentations": [
     {
-      "name": "",
-      "event": "",
-      "date": "",
-      "location": "",
-      "description": ""
-    },
-  ],
-  "teaching": [
-    {
-      "course": "",
-      "institution": "",
-      "date": "",
-      "role": "",
-      "description": ""
-    },
-  ],
-  "portfolio": [
-    {
-      "name": "",
-      "category": "",
-      "date": "",
-      "url": "",
-      "description": ""
+      "name": "Efficient LLM Inference",
+      "keywords": ["edge computing", "task scheduling", "token efficiency"]
     }
   ]
 }

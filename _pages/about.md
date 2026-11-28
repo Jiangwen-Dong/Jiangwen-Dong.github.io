@@ -1,28 +1,73 @@
 ---
 permalink: /
-title: ""
-author_profile: true
+layout: default
+description: "Jiangwen Dong, PhD student at PolyU, researches graph-driven multi-agent reasoning and efficient LLM inference across edge and cloud devices."
 redirect_from:
   - /about/
   - /about.html
 ---
 
-I am a PhD student at [The Hong Kong Polytechnic University (PolyU)](https://www.polyu.edu.hk/), advised by [Prof. Wanyu Lin](https://www.comp.polyu.edu.hk/~wanyulin/). My research focuses on **graph-driven multi-agent systems** that enable efficient, adaptive, and distributed LLM reasoning across edge–cloud environments.
+<main id="main-content" class="site-frame homepage">
+  <aside class="home-profile" aria-label="Profile and contact">
+    <img class="home-portrait" src="{{ '/images/portrait.webp' | relative_url }}" alt="Portrait of {{ site.author.name | escape }}" width="640" height="640" fetchpriority="high">
+    <div class="home-profile-info">
+      <h1>{{ site.author.name | escape }}</h1>
+      <p class="home-role">PhD student at {{ site.author.employer | escape }}</p>
+      <p class="home-location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> {{ site.author.location | escape }}</p>
+      <ul class="home-profile-links" aria-label="Contact and profiles">
+        <li><a href="mailto:{{ site.author.email }}"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email</a></li>
+        <li><a href="{{ site.author.googlescholar | escape }}"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a></li>
+        <li><a href="https://github.com/{{ site.author.github }}"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a></li>
+      </ul>
+    </div>
+  </aside>
 
-## Research Interests
+  <div class="home-content">
+    {% assign hybridflow = site.publications | where: "url", "/publication/2026-hybridflow.html" | first %}
+    {% assign s_dag = site.publications | where: "url", "/publication/2026-s-dag.html" | first %}
 
-My work integrates three core areas:
+    <section class="home-section" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About Me</h2>
+      <p class="home-intro">I’m a Ph.D. student at <a href="https://www.polyu.edu.hk/">The Hong Kong Polytechnic University (PolyU)</a>, advised by <a href="https://www.comp.polyu.edu.hk/~wanyulin/">Prof. Wanyu Lin</a>.</p>
+      <p>I study how language models with different strengths can work together to solve reasoning tasks efficiently. In <a href="{{ s_dag.paperurl | escape }}">S-DAG</a>, we use a graph of subject dependencies to coordinate specialized models. In <a href="{{ hybridflow.paperurl | escape }}">HybridFlow</a>, we schedule subtasks across edge and cloud models to reduce latency and token use.</p>
+      <p>I’m also interested in how continual learning and federated personalization can help multi-agent systems adapt to new tasks and users.</p>
+    </section>
 
-- **Graph Intelligence** — Structured reasoning via graph-based representations
-- **Multi-Agent Collaboration** — Coordinating heterogeneous LLM agents
-- **Efficient Distributed Systems** — Edge–cloud computation and adaptive scheduling
+    <section class="home-section" id="news" aria-labelledby="news-title">
+      <h2 id="news-title"><span class="section-icon" aria-hidden="true">🔥</span> News</h2>
+      <ul class="dated-list">
+        <li><time datetime="2026-05">2026.05</time><span><span aria-hidden="true">🎉</span> One first-author paper, <a href="{{ hybridflow.paperurl | escape }}">HybridFlow</a>, was accepted at ICML 2026!</span></li>
+        <li><time datetime="2025-12">2025.12</time><span><span aria-hidden="true">🎉</span> One first-author paper, <a href="{{ s_dag.paperurl | escape }}">S-DAG</a>, was accepted at AAAI 2026!</span></li>
+      </ul>
+    </section>
 
-## News
+    <section class="home-section" id="publications" aria-labelledby="publications-title">
+      <h2 id="publications-title"><span class="section-icon" aria-hidden="true">📝</span> Publications</h2>
+      {% assign years = site.publications | reverse | group_by_exp: "paper", "paper.date | date: '%Y'" %}
+      {% for year in years %}
+        <h3 class="publication-year">{{ year.name }}</h3>
+        <ul class="publication-list">
+          {% for paper in year.items %}
+            {% include publication-entry.html paper=paper %}
+          {% endfor %}
+        </ul>
+      {% endfor %}
+    </section>
 
-- **May 2026** — HybridFlow accepted at ICML 2026
-- **Dec 2025** — S-DAG accepted at AAAI 2026
+    <section class="home-section" id="honors-and-awards" aria-labelledby="awards-title">
+      <h2 id="awards-title"><span class="section-icon" aria-hidden="true">🎖️</span> Honors and Awards</h2>
+      {% include awards-list.html %}
+    </section>
 
-## Education
-
-- **2024–Present** — PhD in Computing, The Hong Kong Polytechnic University
-- **2020–2024** — BEng, Zhejiang University
+    <section class="home-section" id="education" aria-labelledby="education-title">
+      <h2 id="education-title"><span class="section-icon" aria-hidden="true">📖</span> Education</h2>
+      <ul class="dated-list education-list">
+        {% for degree in site.data.cv.education %}
+          <li>
+            <span class="date-range"><time datetime="{{ degree.startDate | escape }}">{{ degree.startDate | replace: '-', '.' }}</time> ~ {% if degree.endDate %}<time datetime="{{ degree.endDate | escape }}">{{ degree.endDate | replace: '-', '.' }}</time>{% else %}present{% endif %}</span>, {{ degree.studyType | escape }}, {{ degree.institution | escape }}
+          </li>
+        {% endfor %}
+      </ul>
+    </section>
+  </div>
+</main>

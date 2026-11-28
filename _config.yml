@@ -7,16 +7,16 @@
 # server process.
 
 # Basic Site Settings
-locale                   : "HONG KONG"
+locale                   : "en_HK"
 site_theme               : "default" # Currently available options are "default", "air"
-title                    : "Jiangwen's Home"
+title                    : "Jiangwen Dong"
 title_separator          : "-"
 name                     : &name "Jiangwen Dong"
 description              : &description "PhD Student at PolyU researching graph-driven multi-agent systems and LLM reasoning"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://jiangwen-dong.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/academicpages.github.io"
+repository               : "Jiangwen-Dong/Jiangwen-Dong.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -35,7 +35,7 @@ author:
   # Academic websites
   # academia         : # URL
   # arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.com/citations?user=Kl-dTYAAAAAJ&hl=en&oi=ao"
+  googlescholar    : "https://scholar.google.com/citations?user=Kl-dTYAAAAAJ"
   # inspire-hep      : # URL
   # impactstory      : # URL
   # orcid            : "https://orcid.org/yourorcidurl"
@@ -168,6 +168,7 @@ exclude:
   - .asset-cache
   - .bundle
   - .github
+  - docs
   - .jekyll-assets-cache
   - .sass-cache
   - assets/js/_main.js
@@ -256,15 +257,6 @@ defaults:
   - scope:
       path: ""
       type: teaching
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
-  # _publications
-  - scope:
-      path: ""
-      type: publications
     values:
       layout: single
       author_profile: true

@@ -1,0 +1,6 @@
+<ul class="dated-list">
+  {% assign awards = site.data.awards | sort: 'date' | reverse %}
+  {% for award in awards %}
+    <li><time datetime="{{ award.date | escape }}">{{ award.date | replace: '-', '.' }}</time><span>{{ award.title | escape }}</span></li>
+  {% endfor %}
+</ul>
