@@ -42,7 +42,7 @@ redirect_from:
     </section>
 
     <section class="home-section" id="work-in-progress" aria-labelledby="work-in-progress-title">
-      <h2 id="work-in-progress-title"><span class="section-icon" aria-hidden="true">📝</span> Work in Progress</h2>
+      <h2 id="work-in-progress-title"><span class="section-icon" aria-hidden="true">🛠️</span> Work in Progress</h2>
       <ul class="project-list">
         <li>
           <h3><a href="https://github.com/Jiangwen-Dong/Awesome-Multiagent-Systems">Awesome Multiagent Systems</a></h3>
