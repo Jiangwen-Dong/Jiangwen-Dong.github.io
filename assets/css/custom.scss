@@ -468,10 +468,24 @@ a:hover {
 }
 
 .dated-list,
+.project-list,
 .publication-list {
   margin: 0;
   padding: 0;
   list-style: none;
+}
+
+.project-list > li {
+  margin: 0;
+}
+
+.project-list h3 {
+  margin: 0 0 0.15rem;
+  font-size: 1rem;
+}
+
+.project-list p {
+  margin: 0;
 }
 
 .dated-list > li,

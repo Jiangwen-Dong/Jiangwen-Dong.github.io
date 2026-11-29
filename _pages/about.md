@@ -41,6 +41,16 @@ redirect_from:
       </ul>
     </section>
 
+    <section class="home-section" id="work-in-progress" aria-labelledby="work-in-progress-title">
+      <h2 id="work-in-progress-title"><span class="section-icon" aria-hidden="true">📝</span> Work in Progress</h2>
+      <ul class="project-list">
+        <li>
+          <h3><a href="https://github.com/Jiangwen-Dong/Awesome-Multiagent-Systems">Awesome Multiagent Systems</a></h3>
+          <p>An ongoing reading list on multi-agent coordination, learning, applications, and evaluation, with links to code and data when available.</p>
+        </li>
+      </ul>
+    </section>
+
     <section class="home-section" id="publications" aria-labelledby="publications-title">
       <h2 id="publications-title"><span class="section-icon" aria-hidden="true">📝</span> Publications</h2>
       {% assign years = site.publications | reverse | group_by_exp: "paper", "paper.date | date: '%Y'" %}
