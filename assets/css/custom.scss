@@ -153,27 +153,6 @@ a:hover {
   color: var(--color-teal);
 }
 
-/* Visitor Map (ClustrMaps) */
-.visitor-map {
-  margin-top: 1.25rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--color-card-border);
-}
-
-.visitor-map a {
-  display: block;
-  width: 75%;
-  margin: 0 auto;
-}
-
-.visitor-map img {
-  width: 100%;
-  border: 1px solid var(--color-card-border);
-  border-radius: var(--radius-sm);
-  display: block;
-  background: var(--color-card-bg);
-}
-
 /* ========================================
    Sidebar / Content Divider
    ======================================== */
@@ -419,6 +398,18 @@ a:hover {
   width: 1.15rem;
   text-align: center;
   font-size: 0.94rem;
+}
+
+.home-visitor-globe {
+  width: 100%;
+  max-width: 9.75rem;
+  margin-top: 0.85rem;
+}
+
+.home-visitor-privacy {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
 }
 
 .publication-links a {

@@ -1,7 +1,7 @@
 ---
 permalink: /terms/
 title: "Terms and Privacy Policy"
-modified: 2016-06-06
+modified: 2026-11-30
 ---
 
 {% include base_path %}
@@ -10,8 +10,6 @@ modified: 2016-06-06
 ## Privacy Policy
 
 The privacy of my visitors is extremely important. This Privacy Policy outlines the types of personal information that is received and collected and how it is used.
-
-First and foremost, I will never share your email address or any other personal information to anyone without your direct consent.
 
 ### Log Files
 
@@ -34,6 +32,6 @@ Third-party advertisers may also place and read cookies on your browser and/or u
 
 If you wish to disable cookies, you may do so through your web browser options. Instructions for doing so can be found on the specific web browsers' websites.
 
-#### Google Analytics
+### Visitor Globe
 
-Google Analytics is a web analytics tool I use to help understand how visitors engage with this website. It reports website trends using cookies and web beacons without identifying individual visitors. You can read [Google Analytics Privacy Policy](https://www.google.com/analytics/learn/privacy.html).
+The homepage uses MapMyVisitors to show where visits come from. When the globe loads, MapMyVisitors processes your IP address to estimate your location and collects visit details such as the page URL, referrer, and browser information. See the [MapMyVisitors Privacy Policy](https://mapmyvisitors.com/b/policy) for details about collection and retention.

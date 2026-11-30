@@ -20,6 +20,10 @@ redirect_from:
         <li><a href="https://github.com/{{ site.author.github }}"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a></li>
         <li class="home-profile-cv"><a href="{{ '/cv/Jiangwen-Dong-CV.pdf' | relative_url }}" aria-label="CV (PDF)"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> CV</a></li>
       </ul>
+      <div class="home-visitor-globe" role="group" aria-label="Visitor globe">
+        <script id="mmvst_globe" src="https://mapmyvisitors.com/globe.js?d=GR4rH_vObSGWpfF9Qsdlk96PFH_1-oAqrIHfgwP2AbY" defer></script>
+        <a class="home-visitor-privacy" href="{{ '/terms/' | relative_url }}#visitor-globe">Visitor privacy</a>
+      </div>
     </div>
   </aside>
 
