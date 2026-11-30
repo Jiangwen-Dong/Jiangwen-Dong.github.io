@@ -35,3 +35,7 @@ If you wish to disable cookies, you may do so through your web browser options. 
 ### Visitor Globe
 
 The homepage uses MapMyVisitors to show where visits come from. When the globe loads, MapMyVisitors processes your IP address to estimate your location and collects visit details such as the page URL, referrer, and browser information. See the [MapMyVisitors Privacy Policy](https://mapmyvisitors.com/b/policy) for details about collection and retention.
+
+### Pageview Counter
+
+The homepage displays a pageview badge from Hits.sh. The provider updates the total when the badge is requested. See the [Hits.sh privacy policy](https://hits.sh/privacy/).

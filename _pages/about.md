@@ -24,6 +24,7 @@ redirect_from:
         <!-- The account's Map Widget key also records visits for this globe. -->
         <script id="mmvst_globe" src="https://mapmyvisitors.com/globe.js?d=IWswp0F54j-s8Nf1MqqscV_2hpIJKmR1LaGGnuJd-Zw" defer></script>
       </div>
+      <img class="home-pageview-count" src="https://hits.sh/jiangwen-dong.github.io.svg?view=total&amp;label=Total%20views&amp;color=0b7469&amp;labelColor=34455c" alt="Total homepage pageviews" height="20" referrerpolicy="no-referrer">
     </div>
   </aside>
 
