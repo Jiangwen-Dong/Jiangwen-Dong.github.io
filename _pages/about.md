@@ -21,7 +21,8 @@ redirect_from:
         <li class="home-profile-cv"><a href="{{ '/cv/Jiangwen-Dong-CV.pdf' | relative_url }}" aria-label="CV (PDF)"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> CV</a></li>
       </ul>
       <div class="home-visitor-globe" role="group" aria-label="Visitor globe">
-        <script id="mmvst_globe" src="https://mapmyvisitors.com/globe.js?d=GR4rH_vObSGWpfF9Qsdlk96PFH_1-oAqrIHfgwP2AbY" defer></script>
+        <!-- The account's Map Widget key also records visits for this globe. -->
+        <script id="mmvst_globe" src="https://mapmyvisitors.com/globe.js?d=IWswp0F54j-s8Nf1MqqscV_2hpIJKmR1LaGGnuJd-Zw" defer></script>
       </div>
     </div>
   </aside>
