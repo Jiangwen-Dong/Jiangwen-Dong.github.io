@@ -18,3 +18,11 @@ package-lock.json
 
 # Ignore folders related to IDEs
 .vscode/
+
+# LaTeX build intermediates for the CV
+/cv/*.aux
+/cv/*.fdb_latexmk
+/cv/*.fls
+/cv/*.log
+/cv/*.out
+/cv/*.synctex.gz

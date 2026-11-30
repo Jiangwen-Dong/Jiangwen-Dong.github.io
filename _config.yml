@@ -94,7 +94,6 @@ breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
 future                   : true
 read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
-talkmap_link             : false      #change to true to add link to talkmap on talks page
 comments:
   provider               : # false (default), "disqus", "discourse", "facebook", "google-plus", "staticman", "custom"
   disqus:
@@ -161,7 +160,6 @@ analytics:
 include:
   - .htaccess
   - _pages
-  - files
 exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
@@ -171,6 +169,13 @@ exclude:
   - docs
   - .jekyll-assets-cache
   - .sass-cache
+  - cv/*.aux
+  - cv/*.fdb_latexmk
+  - cv/*.fls
+  - cv/*.log
+  - cv/*.out
+  - cv/*.synctex.gz
+  - cv/*.tex
   - assets/js/_main.js
   - assets/js/plugins
   - assets/js/vendor
@@ -184,6 +189,7 @@ exclude:
   - LICENSE
   - local
   - log
+  - markdown_generator
   - node_modules
   - package.json*
   - Rakefile

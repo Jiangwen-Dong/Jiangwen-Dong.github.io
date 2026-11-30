@@ -1,0 +1,95 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{sourcesans}
+\usepackage[margin=20mm,top=18mm]{geometry}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+\definecolor{ink}{HTML}{172637}
+\definecolor{muted}{HTML}{465764}
+\definecolor{teal}{HTML}{0B6960}
+\definecolor{rule}{HTML}{CFDAD9}
+\hypersetup{
+  colorlinks=true,
+  urlcolor=teal,
+  pdftitle={Jiangwen Dong - Curriculum Vitae},
+  pdfauthor={Jiangwen Dong}
+}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\linespread{1.08}
+\raggedright
+
+\newcommand{\cvsection}[1]{%
+  \par\addvspace{1.6em}%
+  {\large\color{ink}\textbf{#1}\par}%
+  \vspace{0.28em}%
+  {\color{rule}\hrule height 0.5pt}%
+  \vspace{0.55em}%
+}
+
+\newcommand{\datedentry}[2]{%
+  \par\noindent
+  \makebox[3.6cm][l]{\small\color{muted}\strut #1}%
+  \begin{minipage}[t]{\dimexpr\linewidth-3.6cm\relax}%
+    \raggedright #2%
+  \end{minipage}\par
+  \vspace{0.4em}%
+}
+
+\newcommand{\contactseparator}{\enspace\textcolor{muted}{\textperiodcentered}\enspace}
+
+\begin{document}
+\sffamily
+\color{ink}
+
+{\rmfamily\bfseries\fontsize{36}{39}\selectfont Jiangwen Dong\par}
+\vspace{0.45em}
+{\large Ph.D.\ student at The Hong Kong Polytechnic University\par}
+\vspace{0.65em}
+{\small
+  \href{mailto:jiangwen.dong@connect.polyu.hk}{jiangwen.dong@connect.polyu.hk}%
+  \contactseparator\href{https://jiangwen-dong.github.io/}{Website}%
+  \contactseparator\href{https://scholar.google.com/citations?user=Kl-dTYAAAAAJ}{Google Scholar}%
+  \contactseparator\href{https://github.com/Jiangwen-Dong}{GitHub}\par
+}
+\vspace{1.1em}
+{\color{teal}\hrule height 1.2pt}
+
+\cvsection{Education}
+\datedentry{Sep. 2024 -- present}{%
+  \textbf{The Hong Kong Polytechnic University (PolyU)}\par
+  Ph.D.\ student, advised by \href{https://www.comp.polyu.edu.hk/~wanyulin/}{Prof.\ Wanyu Lin}%
+}
+\datedentry{Sep. 2020 -- Jul. 2024}{\textbf{Zhejiang University (ZJU)}\par B.S.}
+
+\cvsection{Research Interests}
+Graph-structured reasoning with multiple language models, efficient inference across edge and cloud models, and adaptation through continual learning and federated personalization.
+
+\cvsection{Publications}
+\datedentry{ICML 2026}{%
+  \href{https://arxiv.org/abs/2512.22137}{\textbf{HybridFlow: Adaptive Task Scheduling for Fast and Token-Efficient LLM Inference in Edge-Cloud Collaboration}}\par
+  {\small \textbf{Jiangwen Dong}, Jiayu Li, Wanyu Lin}%
+}
+\datedentry{AAAI 2026}{%
+  \href{https://arxiv.org/abs/2511.06727}{\textbf{S-DAG: A Subject-Based Directed Acyclic Graph for Multi-Agent Heterogeneous Reasoning}}\par
+  {\small \textbf{Jiangwen Dong}, Zehui Lin, Wanyu Lin, Mingjin Zhang}%
+}
+
+\cvsection{Work in Progress}
+\href{https://github.com/Jiangwen-Dong/Awesome-Multiagent-Systems}{\textbf{Awesome Multiagent Systems}}\par
+An ongoing reading list on multi-agent coordination, learning, applications, and evaluation, with links to code and data where available.
+
+\cvsection{Honors and Awards}
+\datedentry{Jul. 2025}{Best Paper Merit at the 3rd PolyU Research Student Conference}
+\datedentry{Oct. 2023}{National Encouragement Scholarship}
+\datedentry{Oct. 2022}{National Encouragement Scholarship}
+\datedentry{Oct. 2021}{Zhejiang Provincial Government Scholarship}
+
+\end{document}
