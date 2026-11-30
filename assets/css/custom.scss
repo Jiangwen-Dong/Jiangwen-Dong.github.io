@@ -319,13 +319,14 @@ a:hover {
 }
 
 .home-profile {
+  --home-portrait-width: 9.75rem;
   align-self: start;
 }
 
 .home-portrait {
   display: block;
   width: 100%;
-  max-width: 9.75rem;
+  max-width: var(--home-portrait-width);
   height: auto;
   border-radius: 50%;
   margin-bottom: 0.8rem;
@@ -402,14 +403,8 @@ a:hover {
 
 .home-visitor-globe {
   width: 100%;
-  max-width: 9.75rem;
+  max-width: calc(var(--home-portrait-width) * 0.9);
   margin-top: 0.85rem;
-}
-
-.home-visitor-privacy {
-  display: block;
-  margin-top: 0.25rem;
-  font-size: 0.75rem;
 }
 
 .publication-links a {
@@ -615,8 +610,9 @@ a:hover {
   }
 
   .home-profile {
+    --home-portrait-width: clamp(4rem, 22vw, 7.5rem);
     display: grid;
-    grid-template-columns: clamp(4rem, 22vw, 7.5rem) minmax(0, 1fr);
+    grid-template-columns: var(--home-portrait-width) minmax(0, 1fr);
     gap: 0.85rem;
   }
 
