@@ -1,95 +1,82 @@
-\documentclass[11pt,a4paper]{article}
+% Layout: moderncv Banking style (https://github.com/moderncv/moderncv).
+% !TEX program = pdflatex
+\PassOptionsToPackage{colorlinks}{hyperref}
+\documentclass[11pt,a4paper]{moderncv}
 
-\usepackage[T1]{fontenc}
-\usepackage{newtxtext}
-\usepackage{sourcesans}
-\usepackage[margin=20mm,top=18mm]{geometry}
+\moderncvstyle[nosymbols]{banking}
+\usepackage[margin=22mm,top=22mm]{geometry}
+\usepackage{tgheros}
 \usepackage{microtype}
-\usepackage{xcolor}
-\usepackage{hyperref}
+\renewcommand*{\familydefault}{\sfdefault}
+\nopagenumbers
 
-\definecolor{ink}{HTML}{172637}
-\definecolor{muted}{HTML}{465764}
-\definecolor{teal}{HTML}{0B6960}
-\definecolor{rule}{HTML}{CFDAD9}
-\hypersetup{
-  colorlinks=true,
-  urlcolor=teal,
-  pdftitle={Jiangwen Dong - Curriculum Vitae},
-  pdfauthor={Jiangwen Dong}
-}
+\definecolor{cvink}{HTML}{133047}
+\definecolor{cvmuted}{HTML}{465564}
+\definecolor{cvlink}{HTML}{0D665F}
+\colorlet{firstnamecolor}{cvink}
+\colorlet{lastnamecolor}{cvink}
+\colorlet{addresscolor}{cvmuted}
+\colorlet{sectioncolor}{cvink}
+\colorlet{bodyrulecolor}{cvink!32}
+\renewcommand*{\namefont}{\fontsize{34}{38}\selectfont\bfseries}
+\renewcommand*{\sectionfont}{\large\bfseries}
+\renewcommand*{\addressfont}{\small\normalfont}
+\linespread{1.09}
+
 \input{glyphtounicode}
 \pdfgentounicode=1
-
-\pagestyle{empty}
-\setlength{\parindent}{0pt}
-\linespread{1.08}
-\raggedright
-
-\newcommand{\cvsection}[1]{%
-  \par\addvspace{1.6em}%
-  {\large\color{ink}\textbf{#1}\par}%
-  \vspace{0.28em}%
-  {\color{rule}\hrule height 0.5pt}%
-  \vspace{0.55em}%
+\AtBeginDocument{%
+  \hypersetup{%
+    urlcolor=cvlink,
+    pdftitle={Jiangwen Dong - Curriculum Vitae},
+    pdfsubject={Academic curriculum vitae}
+  }%
 }
 
-\newcommand{\datedentry}[2]{%
-  \par\noindent
-  \makebox[3.6cm][l]{\small\color{muted}\strut #1}%
-  \begin{minipage}[t]{\dimexpr\linewidth-3.6cm\relax}%
-    \raggedright #2%
-  \end{minipage}\par
-  \vspace{0.4em}%
+\name{Jiangwen}{Dong}
+\newcommand*{\contactsep}{\enspace\textcolor{cvmuted}{\textperiodcentered}\enspace}
+\extrainfo{%
+  \href{mailto:jiangwen.dong@connect.polyu.hk}{jiangwen.dong@connect.polyu.hk}%
+  \contactsep\href{https://jiangwen-dong.github.io/}{Website}%
+  \contactsep\href{https://scholar.google.com/citations?user=Kl-dTYAAAAAJ}{Google Scholar}%
+  \contactsep\href{https://github.com/Jiangwen-Dong}{GitHub}%
 }
 
-\newcommand{\contactseparator}{\enspace\textcolor{muted}{\textperiodcentered}\enspace}
+\newcommand*{\cvpaper}[4]{%
+  \cvitem[0.8em]{}{%
+    \href{#1}{\textbf{#2}}\\
+    {\small\textcolor{cvmuted}{\textbf{#3}}\contactsep #4}%
+  }%
+}
 
 \begin{document}
-\sffamily
-\color{ink}
+\makecvtitle
 
-{\rmfamily\bfseries\fontsize{36}{39}\selectfont Jiangwen Dong\par}
-\vspace{0.45em}
-{\large Ph.D.\ student at The Hong Kong Polytechnic University\par}
-\vspace{0.65em}
-{\small
-  \href{mailto:jiangwen.dong@connect.polyu.hk}{jiangwen.dong@connect.polyu.hk}%
-  \contactseparator\href{https://jiangwen-dong.github.io/}{Website}%
-  \contactseparator\href{https://scholar.google.com/citations?user=Kl-dTYAAAAAJ}{Google Scholar}%
-  \contactseparator\href{https://github.com/Jiangwen-Dong}{GitHub}\par
-}
-\vspace{1.1em}
-{\color{teal}\hrule height 1.2pt}
+\section{Education}
+\cventry[0.7em]{Sep.\ 2024 -- present}{Ph.D.\ student}%
+  {The Hong Kong Polytechnic University (PolyU)}{}{}%
+  {Advisor: \href{https://www.comp.polyu.edu.hk/~wanyulin/}{Prof.\ Wanyu Lin}}
+\cventry{Sep.\ 2020 -- Jul.\ 2024}{B.S.}{Zhejiang University (ZJU)}{}{}{}
 
-\cvsection{Education}
-\datedentry{Sep. 2024 -- present}{%
-  \textbf{The Hong Kong Polytechnic University (PolyU)}\par
-  Ph.D.\ student, advised by \href{https://www.comp.polyu.edu.hk/~wanyulin/}{Prof.\ Wanyu Lin}%
-}
-\datedentry{Sep. 2020 -- Jul. 2024}{\textbf{Zhejiang University (ZJU)}\par B.S.}
+\section{Research Interests}
+\cvitem{}{Graph-structured reasoning with multiple language models, efficient edge--cloud inference, continual learning, and federated personalization.}
 
-\cvsection{Research Interests}
-Graph-structured reasoning with multiple language models, efficient inference across edge and cloud models, and adaptation through continual learning and federated personalization.
+\section{Publications}
+\cvpaper{https://arxiv.org/abs/2512.22137}%
+  {HybridFlow: Adaptive Task Scheduling for Fast and Token-Efficient LLM Inference in Edge-Cloud Collaboration}%
+  {ICML 2026}{\textbf{Jiangwen Dong}, Jiayu Li, Wanyu Lin}
+\cvpaper{https://arxiv.org/abs/2511.06727}%
+  {S-DAG: A Subject-Based Directed Acyclic Graph for Multi-Agent Heterogeneous Reasoning}%
+  {AAAI 2026}{\textbf{Jiangwen Dong}, Zehui Lin, Wanyu Lin, Mingjin Zhang}
 
-\cvsection{Publications}
-\datedentry{ICML 2026}{%
-  \href{https://arxiv.org/abs/2512.22137}{\textbf{HybridFlow: Adaptive Task Scheduling for Fast and Token-Efficient LLM Inference in Edge-Cloud Collaboration}}\par
-  {\small \textbf{Jiangwen Dong}, Jiayu Li, Wanyu Lin}%
-}
-\datedentry{AAAI 2026}{%
-  \href{https://arxiv.org/abs/2511.06727}{\textbf{S-DAG: A Subject-Based Directed Acyclic Graph for Multi-Agent Heterogeneous Reasoning}}\par
-  {\small \textbf{Jiangwen Dong}, Zehui Lin, Wanyu Lin, Mingjin Zhang}%
-}
+\section{Work in Progress}
+\cvitem{}{\href{https://github.com/Jiangwen-Dong/Awesome-Multiagent-Systems}{\textbf{Awesome Multiagent Systems}}\\
+A curated reading list on multi-agent coordination, learning, applications, and evaluation, with links to code and data where available.}
 
-\cvsection{Work in Progress}
-\href{https://github.com/Jiangwen-Dong/Awesome-Multiagent-Systems}{\textbf{Awesome Multiagent Systems}}\par
-An ongoing reading list on multi-agent coordination, learning, applications, and evaluation, with links to code and data where available.
-
-\cvsection{Honors and Awards}
-\datedentry{Jul. 2025}{Best Paper Merit at the 3rd PolyU Research Student Conference}
-\datedentry{Oct. 2023}{National Encouragement Scholarship}
-\datedentry{Oct. 2022}{National Encouragement Scholarship}
-\datedentry{Oct. 2021}{Zhejiang Provincial Government Scholarship}
+\section{Honors and Awards}
+\cvitemwithcomment[0.45em]{}{Best Paper Merit at the 3rd PolyU Research Student Conference}{Jul.\ 2025}
+\cvitemwithcomment[0.45em]{}{National Encouragement Scholarship}{Oct.\ 2023}
+\cvitemwithcomment[0.45em]{}{National Encouragement Scholarship}{Oct.\ 2022}
+\cvitemwithcomment{}{Zhejiang Provincial Government Scholarship}{Oct.\ 2021}
 
 \end{document}
