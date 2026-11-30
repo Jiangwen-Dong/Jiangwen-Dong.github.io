@@ -18,8 +18,8 @@ redirect_from:
         <li><a href="mailto:{{ site.author.email }}"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email</a></li>
         <li><a href="{{ site.author.googlescholar | escape }}"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a></li>
         <li><a href="https://github.com/{{ site.author.github }}"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a></li>
+        <li class="home-profile-cv"><a href="{{ '/cv/Jiangwen-Dong-CV.pdf' | relative_url }}" aria-label="CV (PDF)"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> CV</a></li>
       </ul>
-      <a class="home-cv-link" href="{{ '/cv/Jiangwen-Dong-CV.pdf' | relative_url }}" aria-label="CV (PDF)"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> CV</a>
     </div>
   </aside>
 
