@@ -54,6 +54,10 @@ redirect_from:
           <h3><a href="https://github.com/Jiangwen-Dong/Awesome-Multiagent-Systems">Awesome Multiagent Systems</a></h3>
           <p>An ongoing reading list on multi-agent coordination, learning, applications, and evaluation, with links to code and data when available.</p>
         </li>
+        <li>
+          <h3><a href="https://github.com/Jiangwen-Dong/privacy-preserving-federated-llm">Privacy-Preserving Federated LLM Fine-Tuning</a></h3>
+          <p>Studies how organizations can jointly fine-tune language models for intent classification while keeping training data local and protecting individual records with differential privacy.</p>
+        </li>
       </ul>
     </section>
 

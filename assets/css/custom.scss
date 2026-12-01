@@ -469,6 +469,10 @@ a:hover {
   margin: 0;
 }
 
+.project-list > li + li {
+  margin-top: 0.85rem;
+}
+
 .project-list h3 {
   margin: 0 0 0.15rem;
   font-size: 1rem;
