@@ -551,6 +551,18 @@ a:hover {
   color: #b8d8ff;
 }
 
+.publication-venue--arxiv {
+  border-color: #ebcbd3;
+  background: #fbecf0;
+  color: #86283c;
+}
+
+[data-theme="dark"] .publication-venue--arxiv {
+  border-color: #68434c;
+  background: #3e2730;
+  color: #f7b8c8;
+}
+
 .publication-authors {
   margin: 0;
   font-size: 0.94rem;
