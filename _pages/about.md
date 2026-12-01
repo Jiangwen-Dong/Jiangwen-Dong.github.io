@@ -61,9 +61,12 @@ redirect_from:
       <h2 id="publications-title"><span class="section-icon" aria-hidden="true">📝</span> Publications</h2>
       {% assign years = site.publications | reverse | group_by_exp: "paper", "paper.date | date: '%Y'" %}
       {% for year in years %}
+        {% assign publications = year.items | where_exp: "paper", "paper.category != 'preprints'" %}
+        {% assign preprints = year.items | where: "category", "preprints" %}
+        {% assign papers = publications | concat: preprints %}
         <h3 class="publication-year">{{ year.name }}</h3>
         <ul class="publication-list">
-          {% for paper in year.items %}
+          {% for paper in papers %}
             {% include publication-entry.html paper=paper %}
           {% endfor %}
         </ul>
