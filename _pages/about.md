@@ -34,7 +34,7 @@ redirect_from:
 
     <section class="home-section" id="about" aria-labelledby="about-title">
       <h2 id="about-title">About Me</h2>
-      <p class="home-intro">I’m a Ph.D. student at <a href="https://www.polyu.edu.hk/">The Hong Kong Polytechnic University (PolyU)</a>, advised by <a href="https://www.comp.polyu.edu.hk/~wanyulin/">Prof. Wanyu Lin</a>.</p>
+      <p class="home-intro">I’m a Ph.D. student at <a href="https://www.polyu.edu.hk/">The Hong Kong Polytechnic University (PolyU)</a>.</p>
       <p>I study how language models with different strengths can work together to solve reasoning tasks efficiently. In <a href="{{ s_dag.paperurl | escape }}">S-DAG</a>, we use a graph of subject dependencies to coordinate specialized models. In <a href="{{ hybridflow.paperurl | escape }}">HybridFlow</a>, we schedule subtasks across edge and cloud models to reduce latency and token use.</p>
       <p>I’m also interested in how continual learning and federated personalization can help multi-agent systems adapt to new tasks and users.</p>
     </section>
