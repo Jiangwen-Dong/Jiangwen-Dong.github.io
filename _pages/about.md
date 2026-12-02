@@ -51,6 +51,10 @@ redirect_from:
       <h2 id="work-in-progress-title"><span class="section-icon" aria-hidden="true">🛠️</span> Work in Progress</h2>
       <ul class="project-list">
         <li>
+          <h3><a href="https://github.com/Jiangwen-Dong/awesome-codex">Awesome Codex</a></h3>
+          <p>An independent handbook for the Codex CLI, with runnable exercises, Rust source walkthroughs, and links to upstream tests.</p>
+        </li>
+        <li>
           <h3><a href="https://github.com/Jiangwen-Dong/Awesome-Multiagent-Systems">Awesome Multiagent Systems</a></h3>
           <p>An ongoing reading list on multi-agent coordination, learning, applications, and evaluation, with links to code and data when available.</p>
         </li>

@@ -532,8 +532,20 @@ a:hover {
   line-height: 1.45;
 }
 
+.publication-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.2rem 0.4rem;
+}
+
+.publication-status {
+  color: var(--color-text-body);
+  font: 700 0.75rem/1.3 var(--font-heading);
+  white-space: nowrap;
+}
+
 .publication-venue {
-  justify-self: start;
   padding: 0.2em 0.5em;
   border: 1px solid var(--color-divider);
   border-radius: 0.35em;
@@ -663,6 +675,11 @@ a:hover {
   .publication-entry {
     grid-template-columns: minmax(0, 1fr);
     gap: 0.35rem;
+  }
+
+  .publication-meta {
+    flex-flow: row wrap;
+    align-items: baseline;
   }
 
   .publication-entry > div:only-child {

@@ -1,8 +1,17 @@
 {% assign paper = include.paper %}
 <li class="publication-entry">
-  {% if paper.venue %}
-    {% assign venue = paper.venue_short | default: paper.venue %}
-    <span class="publication-venue publication-venue--{{ venue | slugify }}">{{ venue | escape }} {{ paper.date | date: '%Y' }}</span>
+  {% if paper.venue or paper.ccf_rank or paper.category == 'preprints' %}
+    <div class="publication-meta">
+      {% if paper.venue %}
+        {% assign venue = paper.venue_short | default: paper.venue %}
+        <span class="publication-venue publication-venue--{{ venue | slugify }}">{{ venue | escape }} {{ paper.date | date: '%Y' }}</span>
+      {% endif %}
+      {% if paper.category == 'preprints' %}
+        <span class="publication-status">Preprint</span>
+      {% elsif paper.ccf_rank %}
+        <span class="publication-status">CCF-{{ paper.ccf_rank | escape }}</span>
+      {% endif %}
+    </div>
   {% endif %}
   <div>
     <h4>{% if paper.paperurl %}<a href="{{ paper.paperurl | escape }}">{{ paper.title | escape }}</a>{% else %}{{ paper.title | escape }}{% endif %}</h4>
