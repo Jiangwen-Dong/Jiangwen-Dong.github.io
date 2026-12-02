@@ -87,7 +87,7 @@ redirect_from:
       <ul class="dated-list education-list">
         {% for degree in site.data.cv.education %}
           <li>
-            <span class="date-range"><time datetime="{{ degree.startDate | escape }}">{{ degree.startDate | replace: '-', '.' }}</time> ~ {% if degree.endDate %}<time datetime="{{ degree.endDate | escape }}">{{ degree.endDate | replace: '-', '.' }}</time>{% else %}present{% endif %}</span>, {{ degree.studyType | escape }}, {{ degree.institution | escape }}
+            <span class="date-range"><time datetime="{{ degree.startDate | escape }}">{{ degree.startDate | replace: '-', '.' }}</time> ~ {% if degree.endDate %}<time datetime="{{ degree.endDate | escape }}">{{ degree.endDate | replace: '-', '.' }}</time>{% else %}present{% endif %}</span>, {{ degree.studyType | escape }}, {{ degree.institution | escape }}{% if degree.gpa %}, GPA {{ degree.gpa | escape }}{% endif %}
           </li>
         {% endfor %}
       </ul>
