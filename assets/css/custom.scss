@@ -539,10 +539,14 @@ a:hover {
   gap: 0.2rem 0.4rem;
 }
 
+.publication-venue,
+.publication-status {
+  font: 700 0.8rem/1.3 var(--font-heading);
+  white-space: nowrap;
+}
+
 .publication-status {
   color: var(--color-text-body);
-  font: 700 0.75rem/1.3 var(--font-heading);
-  white-space: nowrap;
 }
 
 .publication-venue {
@@ -551,8 +555,6 @@ a:hover {
   border-radius: 0.35em;
   background: var(--color-card-tint);
   color: var(--color-teal);
-  font: 700 0.8em/1.3 var(--font-heading);
-  white-space: nowrap;
 }
 
 .publication-venue--icml {
