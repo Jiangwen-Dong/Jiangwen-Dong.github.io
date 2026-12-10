@@ -29,6 +29,7 @@ redirect_from:
   </aside>
 
   <div class="home-content">
+    {% assign bandmas = site.publications | where: "url", "/publication/2026-bandmas.html" | first %}
     {% assign hybridflow = site.publications | where: "url", "/publication/2026-hybridflow.html" | first %}
     {% assign s_dag = site.publications | where: "url", "/publication/2026-s-dag.html" | first %}
 
@@ -42,6 +43,7 @@ redirect_from:
     <section class="home-section" id="news" aria-labelledby="news-title">
       <h2 id="news-title"><span class="section-icon" aria-hidden="true">🔥</span> News</h2>
       <ul class="dated-list">
+        <li><time datetime="2026-12">2026.12</time><span><span aria-hidden="true">🎉</span> One first-author paper, <a href="{{ bandmas.paperurl | escape }}">BANDMAS</a>, was accepted at IEEE INFOCOM 2027!</span></li>
         <li><time datetime="2026-05">2026.05</time><span><span aria-hidden="true">🎉</span> One first-author paper, <a href="{{ hybridflow.paperurl | escape }}">HybridFlow</a>, was accepted at ICML 2026!</span></li>
         <li><time datetime="2025-12">2025.12</time><span><span aria-hidden="true">🎉</span> One first-author paper, <a href="{{ s_dag.paperurl | escape }}">S-DAG</a>, was accepted at AAAI 2026!</span></li>
       </ul>
