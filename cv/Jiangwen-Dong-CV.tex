@@ -5,6 +5,7 @@
 
 \moderncvstyle[nosymbols]{banking}
 \usepackage[margin=22mm,top=22mm]{geometry}
+\usepackage{enumitem}
 \usepackage{tgheros}
 \usepackage{microtype}
 \renewcommand*{\familydefault}{\sfdefault}
@@ -43,10 +44,9 @@
 }
 
 \newcommand*{\cvpaper}[4]{%
-  \cvitem[0.8em]{}{%
-    \href{#1}{\textbf{#2}}\\
-    {\small\textcolor{cvmuted}{\textbf{#3}}\contactsep #4}%
-  }%
+  \item
+  \href{#1}{\textbf{#2}}\\
+  {\small\textcolor{cvmuted}{\textbf{#3}}\contactsep #4}%
 }
 
 \begin{document}
@@ -54,26 +54,29 @@
 
 \section{Education}
 \cventry[0.7em]{Sep.\ 2024 -- present}{Ph.D.\ student}%
-  {The Hong Kong Polytechnic University (PolyU)}{}{}%
-  {Advisor: \href{https://www.comp.polyu.edu.hk/~wanyulin/}{Prof.\ Wanyu Lin}}
+  {The Hong Kong Polytechnic University (PolyU)}{}{}{}
 \cventry{Sep.\ 2020 -- Jul.\ 2024}{B.S.}{Zhejiang University (ZJU)}{}{GPA 3.91/4.0}{}
 
 \section{Research Interests}
 \cvitem{}{Graph-structured reasoning with multiple language models, efficient edge--cloud inference, continual learning, and federated personalization.}
 
 \section{Publications}
-\cvpaper{https://arxiv.org/abs/2608.00458}%
-  {BANDMAS: Causality-Inspired Semantic Packet Scheduling for Bandwidth-Efficient Multi-Agent Collaboration}%
-  {IEEE INFOCOM 2027 (accepted)}{\textbf{Jiangwen Dong}, Wanyu Lin}
-\cvpaper{https://arxiv.org/abs/2512.22137}%
-  {HybridFlow: Adaptive Task Scheduling for Fast and Token-Efficient LLM Inference in Edge-Cloud Collaboration}%
-  {ICML 2026}{\textbf{Jiangwen Dong}, Jiayu Li, Wanyu Lin}
-\cvpaper{https://arxiv.org/abs/2511.06727}%
-  {S-DAG: A Subject-Based Directed Acyclic Graph for Multi-Agent Heterogeneous Reasoning}%
-  {AAAI 2026}{\textbf{Jiangwen Dong}, Zehui Lin, Wanyu Lin, Mingjin Zhang}
-\cvpaper{https://arxiv.org/abs/2605.04922v2}%
-  {Evolving Idea Graphs with Learnable Edits-and-Commits for Multi-Agent Scientific Ideation}%
-  {arXiv preprint, 2026}{\textbf{Jiangwen Dong}, Bo Li, Wanyu Lin}
+\begin{enumerate}[label=\arabic*., font=\bfseries\color{cvmuted}, leftmargin=*,
+  align=left, labelsep=0.6em, topsep=0pt, itemsep=0.65em, parsep=0pt]
+  \raggedright
+  \cvpaper{https://arxiv.org/abs/2608.00458}%
+    {BANDMAS: Causality-Inspired Semantic Packet Scheduling for Bandwidth-Efficient Multi-Agent Collaboration}%
+    {IEEE INFOCOM 2027 (CCF-A)}{\textbf{Jiangwen Dong}, Wanyu Lin}
+  \cvpaper{https://arxiv.org/abs/2512.22137}%
+    {HybridFlow: Resource-Adaptive Subtask Routing for Efficient Edge-Cloud LLM Inference}%
+    {ICML 2026 (CCF-A)}{\textbf{Jiangwen Dong}, Jiayu Li, Tianhang Zheng, Wanyu Lin}
+  \cvpaper{https://arxiv.org/abs/2511.06727}%
+    {S-DAG: A Subject-Based Directed Acyclic Graph for Multi-Agent Heterogeneous~Reasoning}%
+    {AAAI 2026 (CCF-A)}{\textbf{Jiangwen Dong}, Zehui Lin, Wanyu Lin, Mingjin Zhang}
+  \cvpaper{https://arxiv.org/abs/2605.04922v2}%
+    {Evolving Idea Graphs with Learnable Edits-and-Commits for Multi-Agent Scientific~Ideation}%
+    {arXiv preprint, 2026}{\textbf{Jiangwen Dong}, Bo Li, Wanyu Lin}
+\end{enumerate}
 
 \section{Work in Progress}
 \cvitem{}{\href{https://github.com/Jiangwen-Dong/Awesome-Multiagent-Systems}{\textbf{Awesome Multiagent Systems}}\\
