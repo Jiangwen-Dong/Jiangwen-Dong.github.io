@@ -1,5 +1,6 @@
 {% assign paper = include.paper %}
 <li class="publication-entry">
+  <h4>{% if paper.paperurl %}<a href="{{ paper.paperurl | escape }}">{{ paper.title | escape }}</a>{% else %}{{ paper.title | escape }}{% endif %}</h4>
   {% if paper.venue or paper.ccf_rank or paper.category == 'preprints' %}
     <div class="publication-meta">
       {% if paper.venue %}
@@ -13,9 +14,6 @@
       {% endif %}
     </div>
   {% endif %}
-  <div>
-    <h4>{% if paper.paperurl %}<a href="{{ paper.paperurl | escape }}">{{ paper.title | escape }}</a>{% else %}{{ paper.title | escape }}{% endif %}</h4>
-    {% include publication-authors.html authors=paper.authors %}
-    {% include publication-links.html paper=paper %}
-  </div>
+  {% include publication-authors.html authors=paper.authors %}
+  {% include publication-links.html paper=paper %}
 </li>

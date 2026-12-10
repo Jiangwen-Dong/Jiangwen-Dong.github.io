@@ -482,8 +482,7 @@ a:hover {
   margin: 0;
 }
 
-.dated-list > li,
-.publication-entry {
+.dated-list > li {
   display: grid;
   grid-template-columns: var(--entry-label-width) minmax(0, 1fr);
   align-items: baseline;
@@ -522,21 +521,24 @@ a:hover {
   margin-top: 1.45rem;
 }
 
-.publication-entry > div:only-child {
-  grid-column: 2;
+.publication-entry {
+  display: grid;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0.7rem 0;
 }
 
 .publication-entry h4 {
-  margin: 0 0 0.15rem;
+  margin: 0;
   font-size: 1rem;
   line-height: 1.45;
 }
 
 .publication-meta {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 0.2rem 0.4rem;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2rem 0.5rem;
 }
 
 .publication-venue,
@@ -584,6 +586,7 @@ a:hover {
 .publication-authors {
   margin: 0;
   font-size: 0.94rem;
+  line-height: 1.45;
 }
 
 .publication-entry .publication-links {
@@ -672,20 +675,6 @@ a:hover {
 
   .dated-list > li {
     gap: 0.55rem;
-  }
-
-  .publication-entry {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 0.35rem;
-  }
-
-  .publication-meta {
-    flex-flow: row wrap;
-    align-items: baseline;
-  }
-
-  .publication-entry > div:only-child {
-    grid-column: auto;
   }
 }
 
