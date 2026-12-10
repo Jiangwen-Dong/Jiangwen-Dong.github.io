@@ -518,7 +518,7 @@ a:hover {
 }
 
 .publication-list + .publication-year {
-  margin-top: 1.45rem;
+  margin-top: 1rem;
 }
 
 .publication-entry {
@@ -532,6 +532,7 @@ a:hover {
   margin: 0;
   font-size: 1rem;
   line-height: 1.45;
+  text-wrap: balance;
 }
 
 .publication-meta {
@@ -617,6 +618,34 @@ a:hover {
   }
 }
 
+@media (max-width: 55.99em) {
+  .homepage {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .home-profile {
+    --home-portrait-width: clamp(4rem, 22vw, 7.5rem);
+    display: grid;
+    grid-template-columns: var(--home-portrait-width) minmax(0, 1fr);
+    gap: 0.85rem;
+  }
+
+  .home-portrait {
+    margin-bottom: 0;
+  }
+
+  .home-profile-links {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0 0.75rem;
+    margin-top: 0.45rem;
+  }
+
+  .home-profile-cv {
+    flex-basis: 100%;
+  }
+}
+
 @media (max-width: 46em) {
   .site-frame {
     width: calc(100% - 2rem);
@@ -643,34 +672,8 @@ a:hover {
     text-align: center;
   }
 
-  .homepage {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .home-profile {
-    --home-portrait-width: clamp(4rem, 22vw, 7.5rem);
-    display: grid;
-    grid-template-columns: var(--home-portrait-width) minmax(0, 1fr);
-    gap: 0.85rem;
-  }
-
-  .home-portrait {
-    margin-bottom: 0;
-  }
-
-  .home-profile-links {
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 0 0.75rem;
-    margin-top: 0.45rem;
-  }
-
-  .home-profile-cv {
-    flex-basis: 100%;
-  }
-
   .home-content {
-    --entry-label-width: 5.75rem;
+    --entry-label-width: 4.25rem;
   }
 
   .dated-list > li {
