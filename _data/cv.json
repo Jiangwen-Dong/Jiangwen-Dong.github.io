@@ -1,7 +1,7 @@
 {
   "basics": {
     "name": "Jiangwen Dong",
-    "label": "PhD student at The Hong Kong Polytechnic University",
+    "label": "Ph.D. student at The Hong Kong Polytechnic University",
     "email": "jiangwen.dong@connect.polyu.hk",
     "website": "https://jiangwen-dong.github.io",
     "location": {
@@ -21,7 +21,7 @@
   "education": [
     {
       "institution": "The Hong Kong Polytechnic University (PolyU)",
-      "area": "PhD in Data Science and Artificial Intelligence",
+      "area": "Ph.D. in Data Science and Artificial Intelligence",
       "studyType": "Ph.D. student",
       "startDate": "2024-09"
     },

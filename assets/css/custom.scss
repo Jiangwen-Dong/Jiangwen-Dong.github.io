@@ -28,11 +28,12 @@
   --transition-base: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-[data-theme="dark"] {
+html[data-theme="dark"] {
+  --global-bg-color: var(--color-bg-subtle);
   --color-teal: #70deca;
   --color-card-tint: #203a3d;
   --color-text-primary: #f8fafc;
-  --color-text-body: #94a3b8;
+  --color-text-body: #bdcadd;
   --color-bg-subtle: #0f172a;
   --color-card-bg: #1e293b;
   --color-card-border: rgba(255, 255, 255, 0.06);
@@ -476,10 +477,20 @@ a:hover {
 .project-list h3 {
   margin: 0 0 0.15rem;
   font-size: 1rem;
+  text-wrap: balance;
 }
 
 .project-list p {
   margin: 0;
+  text-wrap: pretty;
+}
+
+#news .dated-list > li > span {
+  text-wrap: balance;
+}
+
+#news a {
+  white-space: nowrap;
 }
 
 .dated-list > li {
@@ -588,6 +599,12 @@ a:hover {
   margin: 0;
   font-size: 0.94rem;
   line-height: 1.45;
+  text-wrap: balance;
+}
+
+.publication-authors > strong,
+.publication-authors > span {
+  white-space: nowrap;
 }
 
 .publication-entry .publication-links {

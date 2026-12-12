@@ -1,7 +1,8 @@
 ---
 permalink: /
 layout: default
-description: "Jiangwen Dong, PhD student at PolyU, researches graph-driven multi-agent reasoning and efficient LLM inference across edge and cloud devices."
+header:
+  image: portrait.webp
 redirect_from:
   - /about/
   - /about.html
@@ -12,7 +13,7 @@ redirect_from:
     <img class="home-portrait" src="{{ '/images/portrait.webp' | relative_url }}" alt="Portrait of {{ site.author.name | escape }}" width="640" height="640" fetchpriority="high">
     <div class="home-profile-info">
       <h1>{{ site.author.name | escape }}</h1>
-      <p class="home-role">PhD student at {{ site.author.employer | escape }}</p>
+      <p class="home-role">Ph.D. student at {{ site.author.employer | escape }}</p>
       <p class="home-location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> {{ site.author.location | escape }}</p>
       <ul class="home-profile-links" aria-label="Contact and profiles">
         <li><a href="mailto:{{ site.author.email }}"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email</a></li>
@@ -24,7 +25,7 @@ redirect_from:
         <!-- The account's Map Widget key also records visits for this globe. -->
         <script id="mmvst_globe" src="https://mapmyvisitors.com/globe.js?d=IWswp0F54j-s8Nf1MqqscV_2hpIJKmR1LaGGnuJd-Zw" defer></script>
       </div>
-      <img class="home-pageview-count" src="https://hits.sh/jiangwen-dong.github.io.svg?view=total&amp;label=Total%20views&amp;color=0b7469&amp;labelColor=34455c" alt="Total homepage pageviews" height="20" referrerpolicy="no-referrer">
+      <img class="home-pageview-count" src="https://hits.sh/jiangwen-dong.github.io.svg?view=total&amp;label=Total%20views&amp;color=0b7469&amp;labelColor=34455c" alt="Total homepage views" height="20" referrerpolicy="no-referrer" onerror="this.remove()">
     </div>
   </aside>
 
@@ -35,17 +36,17 @@ redirect_from:
 
     <section class="home-section" id="about" aria-labelledby="about-title">
       <h2 id="about-title">About Me</h2>
-      <p class="home-intro">I’m a Ph.D. student at <a href="https://www.polyu.edu.hk/">The Hong Kong Polytechnic University (PolyU)</a>.</p>
-      <p>I study how language models with different strengths can work together to solve reasoning tasks efficiently. In <a href="{{ s_dag.paperurl | escape }}">S-DAG</a>, we use a graph of subject dependencies to coordinate specialized models. In <a href="{{ hybridflow.paperurl | escape }}">HybridFlow</a>, we schedule subtasks across edge and cloud models to reduce latency and token use.</p>
-      <p>I’m also interested in how continual learning and federated personalization can help multi-agent systems adapt to new tasks and users.</p>
+      <p class="home-intro">I’m a Ph.D. student at <a href="https://www.polyu.edu.hk/">The Hong Kong Polytechnic University (PolyU)</a>. I study how large language models (LLMs) with different strengths can reason together efficiently.</p>
+      <p>In <a href="{{ s_dag.paperurl | escape }}">S-DAG</a>, we use a graph to connect related subjects in a question and match each subject to a model with relevant expertise. <a href="{{ hybridflow.paperurl | escape }}">HybridFlow</a> routes subtasks between edge and cloud models to reduce latency and cloud usage. <a href="{{ bandmas.paperurl | escape }}">BANDMAS</a> saves bandwidth by selecting which parts of a message agents should share.</p>
+      <p>I’m also interested in continual learning and federated personalization for multi-agent systems.</p>
     </section>
 
     <section class="home-section" id="news" aria-labelledby="news-title">
       <h2 id="news-title"><span class="section-icon" aria-hidden="true">🔥</span> News</h2>
       <ul class="dated-list">
-        <li><time datetime="2026-12">2026.12</time><span><span aria-hidden="true">🎉</span> One first-author paper, <a href="{{ bandmas.paperurl | escape }}">BANDMAS</a>, was accepted at IEEE INFOCOM 2027!</span></li>
-        <li><time datetime="2026-05">2026.05</time><span><span aria-hidden="true">🎉</span> One first-author paper, <a href="{{ hybridflow.paperurl | escape }}">HybridFlow</a>, was accepted at ICML 2026!</span></li>
-        <li><time datetime="2025-12">2025.12</time><span><span aria-hidden="true">🎉</span> One first-author paper, <a href="{{ s_dag.paperurl | escape }}">S-DAG</a>, was accepted at AAAI 2026!</span></li>
+        <li><time datetime="2026-12">2026.12</time> <span><span aria-hidden="true">🎉</span> My first-author paper <a href="{{ bandmas.paperurl | escape }}">BANDMAS</a> was accepted by IEEE INFOCOM 2027!</span></li>
+        <li><time datetime="2026-05">2026.05</time> <span><span aria-hidden="true">🎉</span> My first-author paper <a href="{{ hybridflow.paperurl | escape }}">HybridFlow</a> was accepted by ICML 2026!</span></li>
+        <li><time datetime="2025-11">2025.11</time> <span><span aria-hidden="true">🎉</span> My first-author paper <a href="{{ s_dag.paperurl | escape }}">S-DAG</a> was accepted by AAAI 2026!</span></li>
       </ul>
     </section>
 
@@ -54,15 +55,15 @@ redirect_from:
       <ul class="project-list">
         <li>
           <h3><a href="https://github.com/Jiangwen-Dong/awesome-codex">Awesome Codex</a></h3>
-          <p>An independent handbook for the Codex CLI, with runnable exercises, Rust source walkthroughs, and links to upstream tests.</p>
+          <p>An independent guide to the Codex CLI with hands-on exercises, Rust code walkthroughs, and links to upstream tests.</p>
         </li>
         <li>
           <h3><a href="https://github.com/Jiangwen-Dong/Awesome-Multiagent-Systems">Awesome Multiagent Systems</a></h3>
-          <p>An ongoing reading list on multi-agent coordination, learning, applications, and evaluation, with links to code and data when available.</p>
+          <p>A curated reading list on multi-agent coordination, learning, applications, and evaluation, with paper summaries and links to available code and datasets.</p>
         </li>
         <li>
           <h3><a href="https://github.com/Jiangwen-Dong/privacy-preserving-federated-llm">Privacy-Preserving Federated LLM Fine-Tuning</a></h3>
-          <p>Studies how organizations can jointly fine-tune language models for intent classification while keeping training data local and protecting individual records with differential privacy.</p>
+          <p>A study of how organizations can jointly fine-tune language models for intent classification while keeping data local and using differential privacy to protect individual records.</p>
         </li>
       </ul>
     </section>

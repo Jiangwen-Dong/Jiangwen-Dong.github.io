@@ -4,7 +4,7 @@ collection: publications
 category: conferences
 permalink: /publication/2026-hybridflow.html
 excerpt: "HybridFlow breaks a query into subtasks and routes them between edge and cloud models to reduce latency and token use."
-date: 2026-01-20
+date: 2026-07-06
 venue: "ICML"
 ccf_rank: A
 authors:
