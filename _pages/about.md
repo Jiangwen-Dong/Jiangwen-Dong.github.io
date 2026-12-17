@@ -39,6 +39,7 @@ redirect_from:
   </aside>
 
   <div class="home-content">
+    {% assign eig = site.publications | where: "url", "/publication/2026-evolving-idea-graphs.html" | first %}
     {% assign bandmas = site.publications | where: "url", "/publication/2026-bandmas.html" | first %}
     {% assign hybridflow = site.publications | where: "url", "/publication/2026-hybridflow.html" | first %}
     {% assign s_dag = site.publications | where: "url", "/publication/2026-s-dag.html" | first %}
@@ -47,12 +48,13 @@ redirect_from:
       <h2 id="about-title">About Me</h2>
       <p class="home-intro">I’m a Ph.D. student at <a href="https://www.polyu.edu.hk/">The Hong Kong Polytechnic University (PolyU)</a>. I study how large language models (LLMs) with different strengths can reason together efficiently.</p>
       <p>In <a href="{{ s_dag.paperurl | escape }}">S-DAG</a>, we use a graph to connect related subjects in a question and match each subject to a model with relevant expertise. <a href="{{ hybridflow.paperurl | escape }}">HybridFlow</a> routes subtasks between edge and cloud models to reduce latency and cloud usage. <a href="{{ bandmas.paperurl | escape }}">BANDMAS</a> saves bandwidth by selecting which parts of a message agents should share.</p>
-      <p>I’m also interested in continual learning and federated personalization for multi-agent systems.</p>
+      <p>In <a href="{{ eig.paperurl | escape }}">Evolving Idea Graphs (EIG)</a>, agents refine research proposals by mapping which claims support or contradict one another. I’m also interested in continual learning and federated personalization for multi-agent systems.</p>
     </section>
 
     <section class="home-section" id="news" aria-labelledby="news-title">
       <h2 id="news-title"><span class="section-icon" aria-hidden="true">🔥</span> News</h2>
       <ul class="dated-list">
+        <li><time datetime="2026-12">2026.12</time> <span><span aria-hidden="true">🎉</span> My first-author paper <a href="{{ eig.paperurl | escape }}">EIG</a> was accepted by ICLR 2027!</span></li>
         <li><time datetime="2026-12">2026.12</time> <span><span aria-hidden="true">🎉</span> My first-author paper <a href="{{ bandmas.paperurl | escape }}">BANDMAS</a> was accepted by IEEE INFOCOM 2027!</span></li>
         <li><time datetime="2026-05">2026.05</time> <span><span aria-hidden="true">🎉</span> My first-author paper <a href="{{ hybridflow.paperurl | escape }}">HybridFlow</a> was accepted by ICML 2026!</span></li>
         <li><time datetime="2025-11">2025.11</time> <span><span aria-hidden="true">🎉</span> My first-author paper <a href="{{ s_dag.paperurl | escape }}">S-DAG</a> was accepted by AAAI 2026!</span></li>
