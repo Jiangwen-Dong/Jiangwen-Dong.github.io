@@ -3,10 +3,10 @@ main:
     fragment: about
   - title: "News"
     fragment: news
-  - title: "Projects"
-    fragment: work-in-progress
   - title: "Publications"
     fragment: publications
+  - title: "Projects"
+    fragment: work-in-progress
   - title: "Awards"
     fragment: honors-and-awards
   - title: "Education"

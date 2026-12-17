@@ -1,7 +1,9 @@
 {% assign links = include.paper %}
 {% if links.codeurl or links.slidesurl or links.bibtexurl or links.link %}
   <ul class="publication-links" aria-label="Publication links">
-    {% if links.codeurl %}<li><a href="{{ links.codeurl | escape }}">Code</a></li>{% endif %}
+    {% if links.codeurl %}
+      <li><a href="{{ links.codeurl | escape }}" aria-label="GitHub repository for {{ links.short_title | default: links.title | escape }}"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a></li>
+    {% endif %}
     {% if links.slidesurl %}<li><a href="{{ links.slidesurl | escape }}">Slides</a></li>{% endif %}
     {% if links.bibtexurl %}<li><a href="{{ links.bibtexurl | escape }}">BibTeX</a></li>{% endif %}
     {% if links.link %}<li><a href="{{ links.link | escape }}">Project page</a></li>{% endif %}

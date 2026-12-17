@@ -1,14 +1,20 @@
 # Jiangwen Dong’s academic website
 
-The site is built with Jekyll and published from `master` by GitHub Pages. [Live website](https://jiangwen-dong.github.io/)
+[Jiangwen Dong’s website](https://jiangwen-dong.github.io/) uses Jekyll. Each push to `master` runs the [publishing workflow](.github/workflows/pages.yml) and deploys the generated site to GitHub Pages. Keep the Pages source set to **GitHub Actions**.
 
 ## Edit the site
 
 - Edit the homepage, news, and projects in `_pages/about.md`.
-- Edit publication records in `_publications/` and awards in `_data/awards.yml`.
+- Edit publication records in `_publications/`. Use `paperurl` for the paper title and `codeurl` for a public GitHub repository. Omit `codeurl` if code is unavailable.
+- To show a framework diagram, save the figure in `images/publications/` and set `figure`, `figure_alt`, and `short_title` in the paper record.
+- Edit awards in `_data/awards.yml`.
 - Edit education in `_data/cv.json`.
 
-Run the local preview with Bundler and Ruby.
+The framework figures come from the HTML versions of [BANDMAS](https://arxiv.org/html/2608.00458v1#S4.F2), [HybridFlow](https://arxiv.org/html/2512.22137v5#S0.F1), [S-DAG](https://arxiv.org/html/2511.06727v2#S1.F2), and [Evolving Idea Graphs](https://arxiv.org/html/2605.04922v2#S3.F1).
+
+## Preview the site
+
+Run the local preview with Ruby 4.0 and Bundler. Commit `Gemfile.lock` when updating dependencies so local previews and GitHub use the same versions.
 
 ```sh
 bundle install

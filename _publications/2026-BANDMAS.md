@@ -1,5 +1,8 @@
 ---
 title: "BANDMAS: Causality-Inspired Semantic Packet Scheduling for Bandwidth-Efficient Multi-Agent Collaboration"
+short_title: "BANDMAS"
+figure: /images/publications/bandmas.svg
+figure_alt: "BANDMAS splits agent messages into packets and selects which packets to send within a bandwidth budget."
 collection: publications
 category: conferences
 permalink: /publication/2026-bandmas.html

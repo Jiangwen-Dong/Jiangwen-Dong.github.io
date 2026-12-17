@@ -34,7 +34,7 @@ redirect_from:
           }).observe(globeContainer, { childList: true, subtree: true });
         </script>
       </div>
-      <img class="home-pageview-count" src="https://hits.sh/jiangwen-dong.github.io.svg?view=total&amp;label=Total%20views&amp;color=0b7469&amp;labelColor=34455c" alt="Total homepage views" height="20" referrerpolicy="no-referrer" onerror="this.remove()">
+      <img class="home-pageview-count" src="https://hits.sh/jiangwen-dong.github.io.svg?view=total&amp;label=Total%20views&amp;color=164583&amp;labelColor=34455c" alt="Total homepage views" height="20" referrerpolicy="no-referrer" onerror="this.remove()">
     </div>
   </aside>
 
@@ -59,6 +59,31 @@ redirect_from:
       </ul>
     </section>
 
+    <section class="home-section" id="publications" aria-labelledby="publications-title">
+      <h2 id="publications-title"><span class="section-icon" aria-hidden="true">📝</span> Publications</h2>
+      {% assign years = site.publications | reverse | group_by_exp: "paper", "paper.date | date: '%Y'" %}
+      {% for year in years %}
+        {% assign publications = year.items | where_exp: "paper", "paper.category != 'preprints'" %}
+        {% assign preprints = year.items | where: "category", "preprints" %}
+        {% assign papers = publications | concat: preprints %}
+        <h3 class="publication-year">{{ year.name }}</h3>
+        <ul class="publication-list">
+          {% for paper in papers %}
+            {% include publication-entry.html paper=paper %}
+          {% endfor %}
+        </ul>
+      {% endfor %}
+      <dialog id="figure-viewer" aria-labelledby="figure-title">
+        <div class="figure-panel">
+          <form method="dialog">
+            <h3 id="figure-title">Framework</h3>
+            <button aria-label="Close figure"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+          </form>
+        </div>
+      </dialog>
+      <script type="module" src="{{ '/assets/js/publication-figures.js' | relative_url }}"></script>
+    </section>
+
     <section class="home-section" id="work-in-progress" aria-labelledby="work-in-progress-title">
       <h2 id="work-in-progress-title"><span class="section-icon" aria-hidden="true">🛠️</span> Work in Progress</h2>
       <ul class="project-list">
@@ -75,22 +100,6 @@ redirect_from:
           <p>A study of how organizations can jointly fine-tune language models for intent classification while keeping data local and using differential privacy to protect individual records.</p>
         </li>
       </ul>
-    </section>
-
-    <section class="home-section" id="publications" aria-labelledby="publications-title">
-      <h2 id="publications-title"><span class="section-icon" aria-hidden="true">📝</span> Publications</h2>
-      {% assign years = site.publications | reverse | group_by_exp: "paper", "paper.date | date: '%Y'" %}
-      {% for year in years %}
-        {% assign publications = year.items | where_exp: "paper", "paper.category != 'preprints'" %}
-        {% assign preprints = year.items | where: "category", "preprints" %}
-        {% assign papers = publications | concat: preprints %}
-        <h3 class="publication-year">{{ year.name }}</h3>
-        <ul class="publication-list">
-          {% for paper in papers %}
-            {% include publication-entry.html paper=paper %}
-          {% endfor %}
-        </ul>
-      {% endfor %}
     </section>
 
     <section class="home-section" id="honors-and-awards" aria-labelledby="awards-title">

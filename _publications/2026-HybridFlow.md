@@ -1,5 +1,9 @@
 ---
 title: "HybridFlow: Resource-Adaptive Subtask Routing for Efficient Edge-Cloud LLM Inference"
+short_title: "HybridFlow"
+figure: /images/publications/hybridflow.svg
+figure_alt: "HybridFlow decomposes a query into subtasks and routes each one to an edge or cloud model."
+codeurl: https://github.com/WanyuGroup/ICML2026_HybridFlow
 collection: publications
 category: conferences
 permalink: /publication/2026-hybridflow.html
