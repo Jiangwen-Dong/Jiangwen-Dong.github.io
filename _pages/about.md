@@ -46,9 +46,9 @@ redirect_from:
 
     <section class="home-section" id="about" aria-labelledby="about-title">
       <h2 id="about-title">About Me</h2>
-      <p class="home-intro">I’m a Ph.D. student at <a href="https://www.polyu.edu.hk/">The Hong Kong Polytechnic University (PolyU)</a>. I study how large language models (LLMs) with different strengths can reason together efficiently.</p>
-      <p>In <a href="{{ s_dag.paperurl | escape }}">S-DAG</a>, we use a graph to connect related subjects in a question and match each subject to a model with relevant expertise. <a href="{{ hybridflow.paperurl | escape }}">HybridFlow</a> routes subtasks between edge and cloud models to reduce latency and cloud usage. <a href="{{ bandmas.paperurl | escape }}">BANDMAS</a> saves bandwidth by selecting which parts of a message agents should share.</p>
-      <p>In <a href="{{ eig.paperurl | escape }}">Evolving Idea Graphs (EIG)</a>, agents refine research proposals by mapping which claims support or contradict one another. I’m also interested in continual learning and federated personalization for multi-agent systems.</p>
+      <p class="home-intro">Hi! My name is Jiangwen Dong. I’m a Ph.D. student at <a href="https://www.polyu.edu.hk/">The Hong Kong Polytechnic University (PolyU)</a>.</p>
+      <p>My research focuses on multi-agent systems powered by large language models. I study how agents with different strengths can divide complex tasks, share information, and reason together while keeping computation and communication costs low. I’m especially interested in how these systems can help researchers develop and refine scientific ideas.</p>
+      <p>I also explore how continual learning and federated personalization can help agents adapt to new tasks and individual users while keeping data local.</p>
     </section>
 
     <section class="home-section" id="news" aria-labelledby="news-title">
