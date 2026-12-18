@@ -1,9 +1,27 @@
-- date: "2021-10"
-  title: Zhejiang Provincial Government Scholarship
-- date: "2022-10"
-  title: National Encouragement Scholarship
-- date: "2023-10"
-  title: National Encouragement Scholarship
-- date: "2025-07"
-  title: Best Paper Merit at the 3rd PolyU Research Student Conference
-  url: https://www.polyu.edu.hk/dsai/news-and-events/news/2025/20250929-best-paper-merit/
+- category: Research and Competition Awards
+  items:
+    - title: Best Paper Merit at the 3rd PolyU Research Student Conference
+      dates: ["2025-07"]
+      url: https://www.polyu.edu.hk/dsai/news-and-events/news/2025/20250929-best-paper-merit/
+    - title: First Prize, Zhejiang University Physics Academic Competition
+      dates: ["2022-07"]
+    - title: Third Prize, Zhejiang Provincial Physics Innovation Competition
+      dates: ["2022-01"]
+
+- category: Scholarships
+  items:
+    - title: National Encouragement Scholarship
+      dates: ["2023-10", "2022-10"]
+    - title: Third-Class Scholarship, Zhejiang University
+      dates: ["2023-09", "2022-09", "2021-09"]
+    - title: Zhejiang Provincial Government Scholarship
+      dates: ["2021-10"]
+
+- category: Academic Honors
+  items:
+    - title: Academic Excellence Award, Zhejiang University
+      dates: ["2023-09", "2022-09", "2021-09"]
+    - title: Outstanding Student, Zhejiang University
+      dates: ["2023-09"]
+    - title: Student Innovation and Entrepreneurship Award, Zhejiang University
+      dates: ["2023-09"]

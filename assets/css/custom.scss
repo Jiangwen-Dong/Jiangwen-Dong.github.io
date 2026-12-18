@@ -561,6 +561,20 @@ a:focus-visible,
   white-space: nowrap;
 }
 
+.award-list > li {
+  grid-template-columns: minmax(0, 1fr) auto;
+  text-wrap: pretty;
+}
+
+.award-dates {
+  white-space: nowrap;
+}
+
+.award-list + .award-category {
+  margin-top: 1rem;
+}
+
+.award-category,
 .publication-year {
   display: flex;
   align-items: center;
@@ -571,6 +585,7 @@ a:focus-visible,
   font-variant-numeric: tabular-nums;
 }
 
+.award-category::after,
 .publication-year::after {
   content: "";
   flex: 1;
@@ -773,6 +788,14 @@ body:has(#figure-viewer[open]) {
 }
 
 @media (max-width: 37em) {
+  .award-list > li {
+    display: block;
+  }
+
+  .award-dates {
+    display: block;
+  }
+
   .publication-entry--illustrated {
     grid-template-columns: 31% minmax(0, 1fr);
     gap: 0.6rem 0.8rem;
