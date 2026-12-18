@@ -1,14 +1,16 @@
 {% for group in site.data.awards %}
   <h3 class="award-category">{{ group.category | escape }}</h3>
-  <ul class="dated-list award-list">
+  <ul class="award-list">
     {% for award in group.items %}
       <li>
-        {% if award.url %}<a href="{{ award.url | escape }}">{{ award.title | escape }}</a>{% else %}<span>{{ award.title | escape }}</span>{% endif %}
-        <span class="award-dates">
-          {% for date in award.dates %}
-            <time datetime="{{ date | escape }}">{{ date | replace: '-', '.' | escape }}</time>{% unless forloop.last %} · {% endunless %}
-          {% endfor %}
-        </span>
+        <div class="award-entry">
+          {% if award.url %}<a href="{{ award.url | escape }}">{{ award.title | escape }}</a>{% else %}<span>{{ award.title | escape }}</span>{% endif %}
+          <span class="award-dates">
+            {% for date in award.dates %}
+              <time datetime="{{ date | escape }}">{{ date | replace: '-', '.' | escape }}</time>{% unless forloop.last %} · {% endunless %}
+            {% endfor %}
+          </span>
+        </div>
       </li>
     {% endfor %}
   </ul>
