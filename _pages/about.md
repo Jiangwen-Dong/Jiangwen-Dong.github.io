@@ -47,8 +47,8 @@ redirect_from:
     <section class="home-section" id="about" aria-labelledby="about-title">
       <h2 id="about-title">About Me</h2>
       <p class="home-intro">Hi! My name is Jiangwen Dong. I’m a Ph.D. student at <a href="https://www.polyu.edu.hk/">The Hong Kong Polytechnic University (PolyU)</a>.</p>
-      <p>My research focuses on <strong>multi-agent reasoning</strong> with large language models. I study how agents with different strengths divide complex tasks and decide what information to share when time, computing power, and bandwidth are limited.</p>
-      <p>I’m especially interested in <strong>AI for scientific discovery</strong> and how agents can help researchers generate, critique, and refine ideas. My broader interests include continual learning and federated personalization.</p>
+      <p>I work on <strong>AI infrastructure</strong> for large language models (LLMs). My research focuses on <strong>efficient LLM inference</strong>, especially how to split work between edge devices and the cloud to reduce latency and cost while maintaining accuracy.</p>
+      <p>My work on <strong>Agentic AI</strong> focuses on multi-agent systems. I study how to assign subtasks to models with different strengths and how agents can share useful information when bandwidth is limited. I’m also interested in continual learning and federated personalization.</p>
     </section>
 
     <section class="home-section" id="news" aria-labelledby="news-title">

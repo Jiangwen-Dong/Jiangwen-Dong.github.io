@@ -41,17 +41,17 @@
     },
     {
       "name": "Research Areas",
-      "keywords": ["Multi-Agent Systems", "Graph Neural Networks", "LLM Reasoning", "Distributed Systems"]
+      "keywords": ["AI Infrastructure", "Efficient LLM Inference", "Agentic AI", "Multi-Agent Systems", "Distributed Systems", "Graph Neural Networks", "LLM Reasoning"]
     }
   ],
   "interests": [
     {
-      "name": "Graph-Driven Multi-Agent Systems",
-      "keywords": ["agent collaboration", "graph reasoning", "heterogeneous reasoning"]
+      "name": "AI Infrastructure and Efficient LLM Inference",
+      "keywords": ["edge–cloud inference", "task routing", "token efficiency"]
     },
     {
-      "name": "Efficient LLM Inference",
-      "keywords": ["edge computing", "task scheduling", "token efficiency"]
+      "name": "Agentic AI and Multi-Agent Systems",
+      "keywords": ["agent collaboration", "communication efficiency", "graph reasoning", "heterogeneous reasoning"]
     }
   ]
 }

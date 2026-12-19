@@ -744,28 +744,25 @@ a:focus-visible,
   color: var(--color-link);
 }
 
-.publication-venue--icml {
-  border-color: #dbd7f7;
-  background: #f1effe;
-  color: #514293;
-}
+// Match the venue slug across years. Each theme uses text, fill, then border.
+@each $venue, $ink, $fill, $line, $dark-ink, $dark-fill, $dark-line in (
+  infocom #144e98 #e8f2ff #c3dafa  #b6daff #183354 #355c8b,
+  iclr    #086456 #e1f7f0 #afe5d6  #96efda #113c39 #2e6961,
+  icml    #5939a5 #f0ecff #d8cefb  #d4c5ff #33285a #5c4b88,
+  aaai    #93430c #fff0dc #f6d0a1  #ffce8b #462d19 #80552a,
+  arxiv   #86283c #fbecf0 #ebcbd3  #f7b8c8 #3e2730 #68434c
+) {
+  .publication-venue--#{$venue} {
+    color: $ink;
+    background: $fill;
+    border-color: $line;
 
-[data-theme="dark"] .publication-venue--icml {
-  border-color: #534a7a;
-  background: #30294c;
-  color: #d1c7ff;
-}
-
-.publication-venue--arxiv {
-  border-color: #ebcbd3;
-  background: #fbecf0;
-  color: #86283c;
-}
-
-[data-theme="dark"] .publication-venue--arxiv {
-  border-color: #68434c;
-  background: #3e2730;
-  color: #f7b8c8;
+    [data-theme="dark"] & {
+      color: $dark-ink;
+      background: $dark-fill;
+      border-color: $dark-line;
+    }
+  }
 }
 
 .publication-authors {

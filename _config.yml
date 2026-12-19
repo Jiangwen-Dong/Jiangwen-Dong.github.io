@@ -12,7 +12,7 @@ site_theme               : "default" # Currently available options are "default"
 title                    : "Jiangwen Dong"
 title_separator          : "-"
 name                     : &name "Jiangwen Dong"
-description              : &description "Jiangwen Dong is a Ph.D. student at The Hong Kong Polytechnic University studying multi-agent reasoning and efficient language model inference."
+description              : &description "Jiangwen Dong is a Ph.D. student at The Hong Kong Polytechnic University working on AI infrastructure, efficient LLM inference, and Agentic AI."
 url                      : https://jiangwen-dong.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,7 +26,7 @@ author:
   avatar           : "portrait.webp"
   name             : "Jiangwen Dong"
   pronouns         : # example: "she/her"
-  bio              : "Ph.D. student studying multi-agent reasoning"
+  bio              : "Ph.D. student working on AI infrastructure, LLM systems, and Agentic AI"
   location         : "Hong Kong"
   employer         : "PolyU"
   uri              : # URL
