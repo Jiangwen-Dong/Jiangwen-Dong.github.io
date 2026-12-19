@@ -5,7 +5,9 @@
 ## Edit the site
 
 - Edit the homepage, news, and projects in `_pages/about.md`.
-- Edit publication records in `_publications/`. Use `paperurl` for the paper title and `codeurl` for a public GitHub repository. Omit `codeurl` if code is unavailable.
+- Edit publication records in `_publications/`. Set `paperurl` to the arXiv abstract for an automatic PDF link, or supply `pdfurl` for other sources. Add `codeurl` when a public repository is available.
+- Put citation files in `assets/bibtex/` and set `bibtexurl` to the path starting with `/`. Add a short `finding` to show an expandable result.
+- For shared first authorship, list the names in `equal_contributors` exactly as they appear under `authors`. See [S-DAG](_publications/2026-S-DAG.md).
 - To show a framework diagram, save the figure in `images/publications/` and set `figure`, `figure_alt`, and `short_title` in the paper record.
 - Edit awards in `_data/awards.yml`.
 - Edit education in `_data/cv.json`.

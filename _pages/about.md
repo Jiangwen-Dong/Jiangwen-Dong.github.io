@@ -47,17 +47,17 @@ redirect_from:
     <section class="home-section" id="about" aria-labelledby="about-title">
       <h2 id="about-title">About Me</h2>
       <p class="home-intro">Hi! My name is Jiangwen Dong. I’m a Ph.D. student at <a href="https://www.polyu.edu.hk/">The Hong Kong Polytechnic University (PolyU)</a>.</p>
-      <p>My research focuses on multi-agent systems powered by large language models. I study how agents with different strengths can divide complex tasks, share information, and reason together while keeping computation and communication costs low. I’m especially interested in how these systems can help researchers develop and refine scientific ideas.</p>
-      <p>I also explore how continual learning and federated personalization can help agents adapt to new tasks and individual users while keeping data local.</p>
+      <p>My research focuses on <strong>multi-agent reasoning</strong> with large language models. I study how agents with different strengths divide complex tasks and decide what information to share when time, computing power, and bandwidth are limited.</p>
+      <p>I’m especially interested in <strong>AI for scientific discovery</strong> and how agents can help researchers generate, critique, and refine ideas. My broader interests include continual learning and federated personalization.</p>
     </section>
 
     <section class="home-section" id="news" aria-labelledby="news-title">
       <h2 id="news-title"><span class="section-icon" aria-hidden="true">🔥</span> News</h2>
       <ul class="dated-list">
-        <li><time datetime="2026-12">2026.12</time> <span><span aria-hidden="true">🎉</span> My first-author paper <a href="{{ eig.paperurl | escape }}">EIG</a> was accepted by ICLR 2027!</span></li>
-        <li><time datetime="2026-12">2026.12</time> <span><span aria-hidden="true">🎉</span> My first-author paper <a href="{{ bandmas.paperurl | escape }}">BANDMAS</a> was accepted by IEEE INFOCOM 2027!</span></li>
-        <li><time datetime="2026-05">2026.05</time> <span><span aria-hidden="true">🎉</span> My first-author paper <a href="{{ hybridflow.paperurl | escape }}">HybridFlow</a> was accepted by ICML 2026!</span></li>
-        <li><time datetime="2025-11">2025.11</time> <span><span aria-hidden="true">🎉</span> My first-author paper <a href="{{ s_dag.paperurl | escape }}">S-DAG</a> was accepted by AAAI 2026!</span></li>
+        <li><time datetime="2026-12">2026.12</time> <span><span aria-hidden="true">🎉</span> <strong>ICLR 2027</strong> accepted my first-author paper <a href="{{ eig.paperurl | escape }}">EIG</a>!</span></li>
+        <li><time datetime="2026-12">2026.12</time> <span><span aria-hidden="true">🎉</span> <strong>IEEE INFOCOM 2027</strong> accepted my first-author paper <a href="{{ bandmas.paperurl | escape }}">BANDMAS</a>!</span></li>
+        <li><time datetime="2026-05">2026.05</time> <span><span aria-hidden="true">🎉</span> <strong>ICML 2026</strong> accepted my first-author paper <a href="{{ hybridflow.paperurl | escape }}">HybridFlow</a>!</span></li>
+        <li><time datetime="2025-11">2025.11</time> <span><span aria-hidden="true">🎉</span> <strong>AAAI 2026</strong> accepted <a href="{{ s_dag.paperurl | escape }}">S-DAG</a>! Zehui Lin and I share first authorship.</span></li>
       </ul>
     </section>
 
@@ -87,19 +87,19 @@ redirect_from:
     </section>
 
     <section class="home-section" id="work-in-progress" aria-labelledby="work-in-progress-title">
-      <h2 id="work-in-progress-title"><span class="section-icon" aria-hidden="true">🛠️</span> Work in Progress</h2>
+      <h2 id="work-in-progress-title"><span class="section-icon" aria-hidden="true">🛠️</span> Selected Projects</h2>
       <ul class="project-list">
         <li>
           <h3><a href="https://github.com/Jiangwen-Dong/awesome-codex">Awesome Codex</a></h3>
-          <p>An independent guide to the Codex CLI with hands-on exercises, Rust code walkthroughs, and links to upstream tests.</p>
+          <p>An independent <a href="https://jiangwen-dong.github.io/awesome-codex/">handbook on the Codex CLI</a> with hands-on exercises, Rust walkthroughs, and links to the tests behind each example.</p>
         </li>
         <li>
           <h3><a href="https://github.com/Jiangwen-Dong/Awesome-Multiagent-Systems">Awesome Multiagent Systems</a></h3>
-          <p>A curated reading list on multi-agent coordination, learning, applications, and evaluation, with paper summaries and links to available code and datasets.</p>
+          <p>A reading list on how agents coordinate, learn, and solve tasks together. Each entry summarizes a paper and links to code and data when available.</p>
         </li>
         <li>
           <h3><a href="https://github.com/Jiangwen-Dong/privacy-preserving-federated-llm">Privacy-Preserving Federated LLM Fine-Tuning</a></h3>
-          <p>A study of how organizations can jointly fine-tune language models for intent classification while keeping data local and using differential privacy to protect individual records.</p>
+          <p>I compare local and federated training for intent classification with language models. The experiments use differential privacy to protect individual records.</p>
         </li>
       </ul>
     </section>

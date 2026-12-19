@@ -1,3 +1,15 @@
+// Keep findings readable when JavaScript is unavailable.
+for (const button of document.querySelectorAll('.finding-toggle')) {
+  const finding = document.getElementById(button.getAttribute('aria-controls'));
+  if (!finding) continue;
+  finding.hidden = true;
+  button.hidden = false;
+  button.addEventListener('click', () => {
+    finding.hidden = !finding.hidden;
+    button.setAttribute('aria-expanded', String(!finding.hidden));
+  });
+}
+
 const viewer = document.getElementById('figure-viewer');
 
 if (viewer?.showModal) {

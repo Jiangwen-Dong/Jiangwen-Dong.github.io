@@ -4,7 +4,7 @@
 \documentclass[11pt,a4paper]{moderncv}
 
 \moderncvstyle[nosymbols]{banking}
-\usepackage[margin=22mm,top=22mm]{geometry}
+\usepackage[margin=20mm,top=17mm,bottom=16mm]{geometry}
 \usepackage{enumitem}
 \usepackage{tgheros}
 \usepackage{microtype}
@@ -22,7 +22,7 @@
 \renewcommand*{\namefont}{\fontsize{34}{38}\selectfont\bfseries}
 \renewcommand*{\sectionfont}{\large\bfseries}
 \renewcommand*{\addressfont}{\small\normalfont}
-\linespread{1.09}
+\linespread{1.05}
 
 \input{glyphtounicode}
 \pdfgentounicode=1
@@ -36,6 +36,7 @@
 
 \name{Jiangwen}{Dong}
 \newcommand*{\contactsep}{\enspace\textcolor{cvmuted}{\textperiodcentered}\enspace}
+\newcommand*{\paperrepo}[1]{\contactsep\href{#1}{Code}}
 \extrainfo{%
   \href{mailto:jiangwen.dong@connect.polyu.hk}{jiangwen.dong@connect.polyu.hk}%
   \contactsep\href{https://jiangwen-dong.github.io/}{Website}%
@@ -52,41 +53,51 @@
 
 \begin{document}
 \makecvtitle
+\vspace{-1.5em}
 
 \section{Education}
-\cventry[0.7em]{Sep.\ 2024 -- present}{Ph.D.\ student}%
+\cventry[0.5em]{Sep.\ 2024 -- present}{Ph.D.\ student}%
   {The Hong Kong Polytechnic University (PolyU)}{}{}{}
 \cventry{Sep.\ 2020 -- Jul.\ 2024}{B.S.}{Zhejiang University (ZJU)}{}{GPA 3.91/4.0}{}
 
 \section{Research Interests}
-\cvitem{}{Graph-based multi-agent reasoning, scientific ideation with language models, efficient \mbox{edge--cloud} inference, continual learning, and federated personalization.}
+\cvitem{}{Multi-agent reasoning with large language models, AI for scientific discovery, efficient edge--cloud inference, continual learning, and federated personalization.}
 
 \section{Publications}
 \begin{enumerate}[label=\arabic*., font=\bfseries\color{cvmuted}, leftmargin=*,
-  align=left, labelsep=0.6em, topsep=0pt, itemsep=0.65em, parsep=0pt]
+  align=left, labelsep=0.6em, topsep=0pt, itemsep=0.55em, parsep=0pt]
   \raggedright
   \cvpaper{https://arxiv.org/abs/2608.00458}%
     {BANDMAS: Causality-Inspired Semantic Packet Scheduling for Bandwidth-Efficient Multi-Agent Collaboration}%
     {IEEE INFOCOM 2027 (CCF-A)}{\textbf{Jiangwen Dong}, Wanyu Lin}
   \cvpaper{https://arxiv.org/abs/2605.04922v2}%
     {Evolving Idea Graphs with Learnable Edits-and-Commits for Multi-Agent Scientific~Ideation}%
-    {ICLR 2027 (CCF-A)}{\textbf{Jiangwen Dong}, Bo Li, Wanyu Lin}
+    {ICLR 2027 (CCF-A)\paperrepo{https://github.com/Jiangwen-Dong/idea-graph}}%
+    {\textbf{Jiangwen Dong}, Bo Li, Wanyu Lin}
   \cvpaper{https://arxiv.org/abs/2512.22137}%
     {HybridFlow: Resource-Adaptive Subtask Routing for Efficient Edge-Cloud LLM Inference}%
-    {ICML 2026 (CCF-A)}{\textbf{Jiangwen Dong}, Jiayu Li, Tianhang Zheng, Wanyu Lin}
+    {ICML 2026 (CCF-A)\paperrepo{https://github.com/WanyuGroup/ICML2026_HybridFlow}}%
+    {\textbf{Jiangwen Dong}, Jiayu Li, Tianhang Zheng, Wanyu Lin}
   \cvpaper{https://arxiv.org/abs/2511.06727}%
     {S-DAG: A Subject-Based Directed Acyclic Graph for Multi-Agent Heterogeneous~Reasoning}%
-    {AAAI 2026 (CCF-A)}{\textbf{Jiangwen Dong}, Zehui Lin, Wanyu Lin, Mingjin Zhang}
+    {AAAI 2026 (CCF-A)\paperrepo{https://github.com/WanyuGroup/AAAI2026_S-DAG}}%
+    {\textbf{Jiangwen Dong}\textsuperscript{*}, Zehui Lin\textsuperscript{*}, Wanyu Lin, Mingjin Zhang%
+     \quad\textcolor{cvmuted}{\footnotesize * Equal contribution}}
 \end{enumerate}
 
-\section{Work in Progress}
+\section{Selected Projects}
+\cvitem[0.5em]{}{\href{https://github.com/Jiangwen-Dong/privacy-preserving-federated-llm}{\textbf{Privacy-Preserving Federated LLM Fine-Tuning}}\\
+Compared local and federated training for intent classification on Banking77 and CLINC150 using LoRA adapters and differential privacy.}
 \cvitem{}{\href{https://github.com/Jiangwen-Dong/Awesome-Multiagent-Systems}{\textbf{Awesome Multiagent Systems}}\\
-A curated reading list on multi-agent coordination, learning, applications, and evaluation, with links to code and data where available.}
+Curated a reading list on agent coordination and learning with summaries, code, and datasets.}
 
-\section{Honors and Awards}
+\section{Academic Service}
+\cvitem{}{\textbf{Reviewer}, \href{https://cvpr.thecvf.com/}{IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)}}
+
+\section{Selected Honors and Awards}
 \cvitemwithcomment[0.45em]{}{Best Paper Merit at the 3rd PolyU Research Student Conference}{Jul.\ 2025}
-\cvitemwithcomment[0.45em]{}{National Encouragement Scholarship}{Oct.\ 2023}
-\cvitemwithcomment[0.45em]{}{National Encouragement Scholarship}{Oct.\ 2022}
+\cvitemwithcomment[0.45em]{}{Outstanding Graduate of Zhejiang University}{Jun.\ 2024}
+\cvitemwithcomment[0.45em]{}{National Encouragement Scholarship}{Oct.\ 2023, Oct.\ 2022}
 \cvitemwithcomment{}{Zhejiang Provincial Government Scholarship}{Oct.\ 2021}
 
 \end{document}

@@ -22,7 +22,7 @@
         {% endif %}
       </div>
     {% endif %}
-    {% include publication-authors.html authors=paper.authors %}
-    {% include publication-links.html paper=paper %}
+    {% include publication-authors.html authors=paper.authors equal_contributors=paper.equal_contributors %}
   </div>
+  {% include publication-links.html paper=paper %}
 </li>

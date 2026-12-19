@@ -1,6 +1,8 @@
 ---
 title: "BANDMAS: Causality-Inspired Semantic Packet Scheduling for Bandwidth-Efficient Multi-Agent Collaboration"
 short_title: "BANDMAS"
+finding: "On recorded Qwen3-4B traffic from SciFact, HotpotQA, and FanOutQA, BANDMAS reduced the number of bytes sent by 53.2% to 77.3% at the selected bandwidth limits."
+bibtexurl: /assets/bibtex/bandmas.bib
 figure: /images/publications/bandmas.svg
 figure_alt: "BANDMAS splits agent messages into packets and selects which packets to send within a bandwidth budget."
 collection: publications
