@@ -109,6 +109,11 @@ redirect_from:
       {% include awards-list.html %}
     </section>
 
+    <section class="home-section" id="academic-service" aria-labelledby="service-title">
+      <h2 id="service-title"><span class="section-icon" aria-hidden="true">🤝</span> Academic Service</h2>
+      <p><strong>Reviewer</strong>, <a href="https://cvpr.thecvf.com/">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</a></p>
+    </section>
+
     <section class="home-section" id="education" aria-labelledby="education-title">
       <h2 id="education-title"><span class="section-icon" aria-hidden="true">📖</span> Education</h2>
       <ul class="dated-list education-list">

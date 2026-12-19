@@ -9,5 +9,7 @@ main:
     fragment: work-in-progress
   - title: "Awards"
     fragment: honors-and-awards
+  - title: "Service"
+    fragment: academic-service
   - title: "Education"
     fragment: education

@@ -2,7 +2,7 @@
 title: "Sitemap"
 permalink: /sitemap/
 author_profile: false
-description: "Find Jiangwen Dong’s research, publications, projects, awards, education, and CV."
+description: "Find Jiangwen Dong’s research, publications, projects, awards, academic service, education, and CV."
 ---
 
 ## [Homepage]({{ '/' | relative_url }})
